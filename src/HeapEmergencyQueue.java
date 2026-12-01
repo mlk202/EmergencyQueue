@@ -83,4 +83,5 @@ public class HeapEmergencyQueue implements EmergencyQueue{
         heap[i] = heap[j];
         heap[j] = temp;
     
+    }
 }
