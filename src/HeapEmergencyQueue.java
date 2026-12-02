@@ -1,9 +1,13 @@
-public class HeapEmergencyQueue implements EmergencyQueue{
+public class HeapEmergencyQueue implements EmergencyQueue {
 
-    private Patient [] heap;
+    private Patient[] heap;
     private int size;
     private int capacity;
-    public HeapEmergencyQueue(int capacity){
+
+    public HeapEmergencyQueue(int capacity) {
+        if (capacity < 1) {
+            capacity = 10;
+        }
         this.capacity = capacity;
         this.size = 0;
         this.heap = new Patient[capacity];
@@ -11,49 +15,66 @@ public class HeapEmergencyQueue implements EmergencyQueue{
 
     @Override
     public void add(Patient p) {
-    if (size == capacity) {
-        resize();
-    }
-    heap[size] = p;
-    size++;
-    siftUp(size - 1);
-        
+        if (size == capacity) {
+            resize();
+        }
+        heap[size] = p;
+        size++;
+        siftUp(size - 1);
+
     }
 
     @Override
     public Patient poll() {
-        
-        throw new UnsupportedOperationException("Unimplemented method 'poll'");
+
+        if (isEmpty()) {
+            return null;
+        }
+        Patient top = heap[0];
+        heap[0] = heap[size - 1];
+        heap[size - 1] = null;
+        size--;
+        if (size > 0) {
+            siftDown(0);
+        }
+        return top;
     }
 
     @Override
     public Patient peek() {
-       
-        throw new UnsupportedOperationException("Unimplemented method 'peek'");
+
+        if (isEmpty()) {
+            return null;
+        }
+        return heap[0];
     }
 
     @Override
     public boolean updateUrgency(int patientId, int newUrgency) {
-        
+
         throw new UnsupportedOperationException("Unimplemented method 'updateUrgency'");
     }
 
     @Override
     public Patient remove(int patientId) {
-        
+
         throw new UnsupportedOperationException("Unimplemented method 'remove'");
     }
 
     @Override
     public int size() {
-        
-        throw new UnsupportedOperationException("Unimplemented method 'size'");
+
+        return size;
     }
 
     @Override
     public boolean isEmpty() {
-       
-        throw new UnsupportedOperationException("Unimplemented method 'isEmpty'");
+
+        if (size == 0) {
+            return true;
+        } else {
+            return false;
+        }
     }
 
     private void resize() {
@@ -65,8 +86,7 @@ public class HeapEmergencyQueue implements EmergencyQueue{
         heap = newHeap;
     }
 
-
-   private void siftUp(int index) {
+    private void siftUp(int index) {
         while (index > 0) {
             int parentIndex = (index - 1) / 2;
             if (heap[index].compareTo(heap[parentIndex]) < 0) {
@@ -78,10 +98,31 @@ public class HeapEmergencyQueue implements EmergencyQueue{
         }
     }
 
+    private void siftDown(int index) {
+        while (true) {
+            int left = 2 * index + 1;
+            int right = 2 * index + 2;
+            int smallest = index;
+
+            if (left < size && heap[left].compareTo(heap[smallest]) < 0) {
+                smallest = left;
+            }
+            if (right < size && heap[right].compareTo(heap[smallest]) < 0) {
+                smallest = right;
+            }
+
+            if (smallest == index) {
+                break;
+            }
+            swap(index, smallest);
+            index = smallest;
+        }
+    }
+
     private void swap(int i, int j) {
         Patient temp = heap[i];
         heap[i] = heap[j];
         heap[j] = temp;
-    
+
     }
 }
