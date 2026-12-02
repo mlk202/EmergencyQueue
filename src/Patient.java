@@ -56,4 +56,9 @@ public class Patient implements Comparable<Patient> {
 
     }
 
+    @Override
+    public String toString() {
+        return "#" + id + " " + name + " [urgency: " + urgency + "] " + complaint;
+    }
+
 }
