@@ -21,12 +21,10 @@ public class HeapEmergencyQueue implements EmergencyQueue {
         heap[size] = p;
         size++;
         siftUp(size - 1);
-
     }
 
     @Override
     public Patient poll() {
-
         if (isEmpty()) {
             return null;
         }
@@ -42,7 +40,6 @@ public class HeapEmergencyQueue implements EmergencyQueue {
 
     @Override
     public Patient peek() {
-
         if (isEmpty()) {
             return null;
         }
@@ -51,30 +48,53 @@ public class HeapEmergencyQueue implements EmergencyQueue {
 
     @Override
     public boolean updateUrgency(int patientId, int newUrgency) {
+        for (int i = 0; i < size; i++) {
+            if (heap[i].getId() == patientId) {
+                int oldUrgency = heap[i].getUrgency();
+                heap[i].setUrgency(newUrgency);
 
-        throw new UnsupportedOperationException("Unimplemented method 'updateUrgency'");
+                if (newUrgency < oldUrgency) {
+                    siftUp(i);
+                } else if (newUrgency > oldUrgency) {
+                    siftDown(i);
+                }
+                return true;
+            }
+        }
+        return false;
     }
 
     @Override
     public Patient remove(int patientId) {
+        for (int i = 0; i < size; i++) {
+            if (heap[i].getId() == patientId) {
+                Patient removed = heap[i];
+                heap[i] = heap[size - 1];
+                heap[size - 1] = null;
+                size--;
 
-        throw new UnsupportedOperationException("Unimplemented method 'remove'");
+                if (i < size) {
+                    int parentIndex = (i - 1) / 2;
+                    if (i > 0 && heap[i].compareTo(heap[parentIndex]) < 0) {
+                        siftUp(i);
+                    } else {
+                        siftDown(i);
+                    }
+                }
+                return removed;
+            }
+        }
+        return null;
     }
 
     @Override
     public int size() {
-
         return size;
     }
 
     @Override
     public boolean isEmpty() {
-
-        if (size == 0) {
-            return true;
-        } else {
-            return false;
-        }
+        return size == 0;
     }
 
     private void resize() {
@@ -123,6 +143,5 @@ public class HeapEmergencyQueue implements EmergencyQueue {
         Patient temp = heap[i];
         heap[i] = heap[j];
         heap[j] = temp;
-
     }
 }
