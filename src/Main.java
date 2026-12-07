@@ -9,11 +9,11 @@ public class Main {
 
         System.out.println("Siradaki en acil (peek): " + queue.peek());
 
-        // Ali'nin (id: 1) durumu agirlasti, aciliyeti 4'ten 1'e cekildi
+        
         queue.updateUrgency(1, 1);
         System.out.println("Guncelleme sonrasi en acil (peek): " + queue.peek());
 
-        // Can (id: 3) muayene olmadan ayrildi
+        
         System.out.println("Cikarilan hasta: " + queue.remove(3));
 
         System.out.println("\n--- Muayene Sirasi ---");
