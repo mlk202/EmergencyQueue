@@ -49,6 +49,7 @@ public class Main {
             System.out.println("4. Update Patient Urgency");
             System.out.println("5. Remove Patient from Queue");
             System.out.println("6. Run Performance Benchmark");
+            System.out.println("7. Load Patients from Dataset (data/patients.csv)");
             System.out.println("0. Exit");
 
             int choice = readInt(scanner, "Select an option: ");
@@ -62,8 +63,10 @@ public class Main {
                     int urgency = readInt(scanner, "Urgency Level (1: Most Urgent - 5: Least Urgent): ");
 
                     try {
-                        Patient p = new Patient(nextId++, name, complaint, urgency, arrivalCounter++);
+                        Patient p = new Patient(nextId, name, complaint, urgency, arrivalCounter);
                         queue.add(p);
+                        nextId++;
+                        arrivalCounter++;
                         System.out.println("Added: " + p);
                     } catch (IllegalArgumentException e) {
                         System.out.println("Error: " + e.getMessage());
@@ -117,6 +120,25 @@ public class Main {
 
                 case 6:
                     Benchmark.runBenchmark();
+                    break;
+
+                case 7:
+                    PatientDataset dataset = PatientDataset.load();
+                    if (dataset == null) {
+                        System.out.println("Dataset file data/patients.csv not found.");
+                        break;
+                    }
+                    int howMany = readInt(scanner, "How many patients to load (1-" + dataset.size() + "): ");
+                    if (howMany < 1 || howMany > dataset.size()) {
+                        System.out.println("Please enter a number between 1 and " + dataset.size() + ".");
+                        break;
+                    }
+                    for (int i = 0; i < howMany; i++) {
+                        queue.add(dataset.createPatient(i, nextId, arrivalCounter));
+                        nextId++;
+                        arrivalCounter++;
+                    }
+                    System.out.println(howMany + " patients loaded. Next patient: " + queue.peek());
                     break;
 
                 case 0:

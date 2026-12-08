@@ -1,0 +1,501 @@
+name,complaint,urgency
+Derya Cakir,Abdominal pain,3
+Emine Acar,Ear pain,4
+Melike Sahin,Back injury,3
+Yasemin Korkmaz,Chest pain,2
+Elif Cetin,Twisted wrist,4
+Cansu Polat,Twisted wrist,4
+Merve Yildiz,High fever,3
+Ibrahim Unal,Skin rash,4
+Onur Yildirim,Allergic reaction,3
+Kaan Korkmaz,Ear pain,4
+Ali Cetin,Broken leg,3
+Murat Yilmaz,High fever,3
+Selin Simsek,Small splinter,5
+Ayse Kurt,Twisted wrist,4
+Mert Aslan,Mild fever,4
+Ayse Sahin,Kidney stone pain,3
+Ebru Dogan,Seizure,2
+Emre Kilic,Twisted wrist,4
+Seda Bulut,Dehydration,3
+Emre Ozdemir,Dehydration,3
+Yusuf Arslan,Broken leg,3
+Busra Arslan,Sprained ankle,4
+Ahmet Bulut,Dehydration,3
+Tolga Arslan,Cold symptoms,5
+Can Bulut,Broken arm,3
+Ahmet Korkmaz,Twisted wrist,4
+Ibrahim Yilmaz,Broken arm,3
+Ahmet Yildiz,High fever,3
+Mert Kaya,Persistent vomiting,3
+Asli Aydin,Back injury,3
+Deniz Demir,Dehydration,3
+Volkan Gunes,High fever with confusion,2
+Can Aydin,Sore throat,4
+Sevgi Arslan,Mild headache,5
+Melike Cetin,Mild fever,4
+Derya Ozdemir,Persistent vomiting,3
+Emine Kurt,Broken leg,3
+Omer Kurt,Eye irritation,4
+Kaan Ozturk,Twisted wrist,4
+Fatma Gunes,Skin rash,4
+Esra Kurt,High fever,3
+Busra Dogan,Dehydration,3
+Onur Kara,Seizure,2
+Hatice Aslan,Back injury,3
+Onur Ozturk,Dehydration,3
+Ebru Yildiz,Sprained ankle,4
+Can Yildirim,Sore throat,4
+Burak Yildirim,Broken arm,3
+Nur Koc,Sore throat,4
+Kerem Celik,Eye irritation,4
+Tolga Koc,Broken arm,3
+Can Gunes,Kidney stone pain,3
+Selin Kaya,Mild headache,5
+Selin Aslan,Kidney stone pain,3
+Emine Polat,Ear pain,4
+Emre Bulut,High fever,3
+Ali Polat,Urinary pain,4
+Ece Sahin,Allergic reaction,3
+Ece Erdogan,Suspected heart attack,2
+Ozlem Sahin,Kidney stone pain,3
+Baris Arslan,Urinary pain,4
+Hatice Aslan,Dehydration,3
+Ebru Ozkan,High fever,3
+Onur Kurt,Minor cut,4
+Emre Ozdemir,Twisted wrist,4
+Volkan Ozturk,Deep cut,3
+Serkan Aksoy,Broken arm,3
+Dilara Erdogan,Back injury,3
+Nur Bulut,Kidney stone pain,3
+Hatice Bulut,Kidney stone pain,3
+Seda Simsek,Drug overdose,2
+Mustafa Sahin,Twisted wrist,4
+Hatice Ozdemir,Chest pain,2
+Deniz Polat,Dehydration,3
+Ali Yilmaz,Abdominal pain,3
+Tolga Cetin,Back injury,3
+Ozlem Yilmaz,Skin rash,4
+Burak Simsek,Allergic reaction,3
+Dilara Acar,Broken leg,3
+Zeynep Ozkan,Dehydration,3
+Arda Acar,Urinary pain,4
+Efe Sahin,Sore throat,4
+Melike Erdogan,Eye irritation,4
+Deniz Aksoy,Allergic reaction,3
+Hatice Yilmaz,Eye irritation,4
+Efe Simsek,Urinary pain,4
+Dilara Celik,Small splinter,5
+Tolga Gunes,Deep cut,3
+Derya Sahin,Abdominal pain,3
+Volkan Unal,Twisted wrist,4
+Ayse Arslan,Back injury,3
+Emine Yildiz,Deep cut,3
+Dilara Arslan,Cough,5
+Fatma Sahin,Chest pain,2
+Fatma Kaya,Eye irritation,4
+Pinar Yilmaz,Ear pain,4
+Serkan Kurt,Eye irritation,4
+Asli Korkmaz,Chest pain,2
+Asli Celik,Minor cut,4
+Kaan Acar,High fever,3
+Emine Celik,Minor cut,4
+Can Polat,Insect bite,5
+Ali Kurt,Abdominal pain,3
+Kaan Korkmaz,Chest pain,2
+Huseyin Demir,Abdominal pain,3
+Gizem Yildirim,Twisted wrist,4
+Zeynep Tekin,Deep cut,3
+Elif Cetin,Persistent vomiting,3
+Dilara Korkmaz,Persistent vomiting,3
+Ozlem Korkmaz,Back injury,3
+Mehmet Kaya,Persistent vomiting,3
+Baris Ozturk,Eye irritation,4
+Nur Gunes,Prescription refill,5
+Ece Yildiz,Chest pain,2
+Can Kaya,Allergic reaction,3
+Sevgi Yildirim,Twisted wrist,4
+Selin Acar,Broken leg,3
+Burak Ozturk,Kidney stone pain,3
+Ismail Erdogan,Seizure,2
+Asli Cetin,Dehydration,3
+Volkan Arslan,Severe abdominal pain,2
+Pinar Aksoy,Abdominal pain,3
+Onur Celik,High fever with confusion,2
+Esra Cetin,Abdominal pain,3
+Nur Dogan,Sore throat,4
+Onur Polat,Wound dressing change,5
+Dilara Simsek,Sprained ankle,4
+Elif Erdogan,Allergic reaction,3
+Derya Dogan,Persistent vomiting,3
+Busra Ozkan,Deep cut,3
+Yasemin Tekin,Broken arm,3
+Cansu Koc,Ear pain,4
+Efe Cetin,Skin rash,4
+Ece Cetin,Twisted wrist,4
+Fatma Polat,Minor cut,4
+Ece Aksoy,Persistent vomiting,3
+Emre Kaya,Urinary pain,4
+Efe Sahin,Back injury,3
+Yasemin Erdogan,Skin rash,4
+Ayse Ozturk,Ear pain,4
+Asli Erdogan,Chest pain,2
+Yusuf Cetin,Urinary pain,4
+Fatma Simsek,Broken leg,3
+Ayse Ozkan,Deep cut,3
+Emine Aksoy,Abdominal pain,3
+Efe Ozdemir,Back injury,3
+Merve Cetin,Deep cut,3
+Esra Yilmaz,Sprained ankle,4
+Ismail Ozturk,Ear pain,4
+Elif Ozturk,Mild fever,4
+Merve Ozdemir,Dehydration,3
+Huseyin Bulut,Abdominal pain,3
+Fatma Aksoy,Minor cut,4
+Ali Kara,Skin rash,4
+Yasemin Erdogan,Broken arm,3
+Kaan Korkmaz,Broken arm,3
+Hatice Ozturk,Broken leg,3
+Efe Yildirim,Dehydration,3
+Can Cakir,Urinary pain,4
+Sevgi Korkmaz,Severe abdominal pain,2
+Murat Simsek,Minor cut,4
+Elif Yildiz,Sprained ankle,4
+Yasemin Yilmaz,Broken arm,3
+Mehmet Kurt,Allergic reaction,3
+Arda Acar,Cough,5
+Irem Ozturk,Sore throat,4
+Ebru Gunes,Skin rash,4
+Esra Arslan,Sprained ankle,4
+Ismail Sahin,Twisted wrist,4
+Serkan Polat,Skin rash,4
+Hatice Yilmaz,Broken arm,3
+Ibrahim Aydin,High fever,3
+Emine Unal,Asthma attack,2
+Emine Yilmaz,High fever,3
+Omer Arslan,High fever,3
+Hatice Acar,Prescription refill,5
+Melike Polat,Twisted wrist,4
+Can Ozkan,Sore throat,4
+Busra Gunes,Urinary pain,4
+Ibrahim Koc,Skin rash,4
+Ebru Sahin,Broken leg,3
+Mustafa Aydin,Ear pain,4
+Elif Acar,Severe burn,2
+Ece Kaya,Minor cut,4
+Mert Arslan,Eye irritation,4
+Seda Celik,Deep cut,3
+Esra Yildiz,Persistent vomiting,3
+Mustafa Kurt,Urinary pain,4
+Kerem Yildirim,Persistent vomiting,3
+Can Arslan,Drug overdose,2
+Zeynep Celik,Persistent vomiting,3
+Asli Cetin,Allergic reaction,3
+Merve Unal,Chest pain,2
+Can Cakir,Mild fever,4
+Elif Acar,Dehydration,3
+Cansu Yildiz,Kidney stone pain,3
+Fatma Ozkan,Abdominal pain,3
+Sevgi Simsek,Broken leg,3
+Can Erdogan,Persistent vomiting,3
+Derya Aslan,Urinary pain,4
+Ece Acar,Minor cut,4
+Volkan Dogan,Eye irritation,4
+Fatma Ozdemir,Insect bite,5
+Burak Ozdemir,High fever,3
+Mert Koc,Deep cut,3
+Ece Yildiz,Mild fever,4
+Murat Erdogan,Mild fever,4
+Hasan Bulut,Deep cut,3
+Busra Gunes,High fever,3
+Melike Cetin,Dehydration,3
+Pinar Aslan,High fever,3
+Dilara Acar,Kidney stone pain,3
+Kaan Ozdemir,Severe abdominal pain,2
+Huseyin Ozturk,Broken leg,3
+Hatice Ozturk,Ear pain,4
+Ozlem Simsek,Persistent vomiting,3
+Tolga Kilic,Severe burn,2
+Murat Yildiz,Back injury,3
+Irem Yilmaz,Eye irritation,4
+Emre Yildiz,Asthma attack,2
+Hasan Sahin,Sore throat,4
+Ozlem Ozkan,Severe burn,2
+Serkan Kilic,Abdominal pain,3
+Kaan Cakir,Persistent vomiting,3
+Zeynep Cakir,Kidney stone pain,3
+Hatice Cakir,Mild fever,4
+Ece Acar,Minor cut,4
+Elif Cetin,Broken leg,3
+Hasan Kilic,Sprained ankle,4
+Hasan Ozturk,Dehydration,3
+Ece Bulut,Abdominal pain,3
+Arda Tekin,Dehydration,3
+Burak Demir,Twisted wrist,4
+Mehmet Gunes,Deep cut,3
+Emine Simsek,Sore throat,4
+Ayse Cakir,Mild headache,5
+Melike Sahin,Persistent vomiting,3
+Onur Cakir,Twisted wrist,4
+Ozlem Unal,Severe abdominal pain,2
+Ismail Demir,Kidney stone pain,3
+Elif Cakir,Persistent vomiting,3
+Kaan Acar,Broken arm,3
+Sevgi Tekin,Dehydration,3
+Kaan Simsek,Persistent vomiting,3
+Ece Simsek,Kidney stone pain,3
+Volkan Demir,Severe abdominal pain,2
+Busra Celik,Broken arm,3
+Hasan Kilic,Deep cut,3
+Selin Yildirim,Prescription refill,5
+Ahmet Aslan,Eye irritation,4
+Ismail Cetin,Urinary pain,4
+Mustafa Sahin,High fever,3
+Mert Arslan,Skin rash,4
+Mustafa Demir,Allergic reaction,3
+Cansu Ozturk,Chest pain,2
+Onur Aydin,High fever,3
+Can Koc,Sprained ankle,4
+Ece Dogan,Persistent vomiting,3
+Pinar Demir,Mild fever,4
+Merve Erdogan,Allergic reaction,3
+Deniz Arslan,Allergic reaction,3
+Kerem Bulut,Persistent vomiting,3
+Dilara Koc,Mild fever,4
+Can Tekin,Back injury,3
+Hatice Unal,Dehydration,3
+Ece Sahin,Eye irritation,4
+Mehmet Sahin,Sore throat,4
+Irem Polat,Ear pain,4
+Ece Koc,Broken leg,3
+Mert Ozkan,Broken leg,3
+Busra Aydin,Back injury,3
+Murat Ozkan,Stroke symptoms,1
+Ismail Kaya,High fever,3
+Emre Acar,Deep cut,3
+Omer Yildirim,Sprained ankle,4
+Ali Erdogan,Mild fever,4
+Murat Koc,Broken arm,3
+Mert Koc,Cough,5
+Irem Kurt,Seizure,2
+Yasemin Polat,Allergic reaction,3
+Kaan Korkmaz,Dehydration,3
+Gizem Ozturk,Persistent vomiting,3
+Arda Dogan,Sprained ankle,4
+Ibrahim Yildirim,Broken arm,3
+Yasemin Cakir,Urinary pain,4
+Deniz Cetin,Severe abdominal pain,2
+Burak Yildirim,Ear pain,4
+Mert Acar,Head injury,2
+Nur Yildiz,Minor bruise,5
+Pinar Erdogan,Skin rash,4
+Emine Kilic,Back injury,3
+Can Yilmaz,Cough,5
+Melike Kaya,Mild fever,4
+Selin Kara,Twisted wrist,4
+Huseyin Cetin,Allergic reaction,3
+Kaan Cetin,Broken arm,3
+Tolga Aydin,Eye irritation,4
+Ismail Ozdemir,Broken leg,3
+Mert Polat,Dehydration,3
+Mert Kara,Ear pain,4
+Seda Cakir,Allergic reaction,3
+Tolga Aslan,Allergic reaction,3
+Esra Gunes,Back injury,3
+Merve Yilmaz,Sprained ankle,4
+Gizem Bulut,Kidney stone pain,3
+Pinar Yilmaz,Abdominal pain,3
+Emine Ozdemir,Kidney stone pain,3
+Sevgi Aslan,Urinary pain,4
+Cansu Kara,Chest pain,2
+Ayse Yildirim,High fever with confusion,2
+Can Aslan,Sore throat,4
+Onur Polat,Allergic reaction,3
+Onur Ozturk,Eye irritation,4
+Mustafa Aydin,Sore throat,4
+Selin Polat,High fever,3
+Gizem Ozkan,Chest pain,2
+Seda Dogan,Kidney stone pain,3
+Efe Yilmaz,Deep cut,3
+Deniz Aslan,Dehydration,3
+Huseyin Polat,Deep cut,3
+Emine Gunes,Dehydration,3
+Burak Demir,Abdominal pain,3
+Onur Aksoy,Deep cut,3
+Busra Kara,Sprained ankle,4
+Elif Aslan,Deep cut,3
+Ibrahim Yilmaz,Wound dressing change,5
+Dilara Ozdemir,Abdominal pain,3
+Gizem Celik,Deep cut,3
+Efe Acar,Dehydration,3
+Efe Erdogan,Skin rash,4
+Huseyin Demir,Skin rash,4
+Emine Yilmaz,Allergic reaction,3
+Merve Celik,Twisted wrist,4
+Asli Aksoy,High fever,3
+Emine Celik,Severe abdominal pain,2
+Dilara Kaya,Urinary pain,4
+Ayse Celik,Seizure,2
+Hasan Arslan,Ear pain,4
+Kaan Erdogan,Asthma attack,2
+Merve Unal,Abdominal pain,3
+Zeynep Kara,High fever,3
+Can Ozdemir,Allergic reaction,3
+Emine Ozkan,Allergic reaction,3
+Baris Unal,High fever,3
+Busra Kara,Eye irritation,4
+Ozlem Kaya,Suspected heart attack,2
+Tolga Kurt,Dehydration,3
+Efe Ozkan,Drug overdose,2
+Serkan Ozdemir,Suspected heart attack,2
+Nur Arslan,High fever,3
+Esra Gunes,Ear pain,4
+Zeynep Kaya,Eye irritation,4
+Elif Koc,Abdominal pain,3
+Serkan Koc,Uncontrolled bleeding,1
+Asli Korkmaz,Deep cut,3
+Ozlem Cakir,Severe abdominal pain,2
+Burak Simsek,Eye irritation,4
+Deniz Celik,Dehydration,3
+Yasemin Kaya,Minor cut,4
+Kaan Cakir,Allergic reaction,3
+Serkan Yilmaz,Broken leg,3
+Arda Cakir,Kidney stone pain,3
+Emine Ozturk,Abdominal pain,3
+Ibrahim Demir,Persistent vomiting,3
+Tolga Unal,Persistent vomiting,3
+Murat Aslan,Urinary pain,4
+Burak Demir,Allergic reaction,3
+Deniz Tekin,Skin rash,4
+Melike Simsek,Abdominal pain,3
+Esra Yilmaz,Sore throat,4
+Deniz Erdogan,Minor cut,4
+Ali Kaya,Severe burn,2
+Dilara Gunes,Persistent vomiting,3
+Ahmet Yildirim,High fever,3
+Yusuf Bulut,Minor cut,4
+Ece Yildirim,Suspected heart attack,2
+Onur Aslan,Deep cut,3
+Cansu Cetin,Skin rash,4
+Ozlem Aslan,Mild headache,5
+Kerem Aydin,Severe burn,2
+Emine Kaya,Persistent vomiting,3
+Pinar Ozkan,Dehydration,3
+Melike Ozdemir,Allergic reaction,3
+Arda Acar,Abdominal pain,3
+Murat Sahin,Skin rash,4
+Elif Polat,Skin rash,4
+Serkan Gunes,Mild fever,4
+Selin Celik,Persistent vomiting,3
+Emre Celik,Head injury,2
+Volkan Aksoy,Head injury,2
+Ahmet Gunes,Kidney stone pain,3
+Fatma Gunes,Back injury,3
+Efe Aksoy,Abdominal pain,3
+Ozlem Kurt,Allergic reaction,3
+Zeynep Unal,Kidney stone pain,3
+Melike Celik,Allergic reaction,3
+Hasan Erdogan,Chest pain,2
+Seda Aydin,Broken arm,3
+Selin Cakir,Deep cut,3
+Emine Kara,Skin rash,4
+Burak Ozdemir,Drug overdose,2
+Dilara Aksoy,Sprained ankle,4
+Gizem Ozdemir,Abdominal pain,3
+Burak Cetin,Minor cut,4
+Serkan Polat,Urinary pain,4
+Seda Ozdemir,Deep cut,3
+Irem Unal,Severe abdominal pain,2
+Can Ozkan,Back injury,3
+Hatice Simsek,Abdominal pain,3
+Murat Arslan,Broken arm,3
+Busra Ozdemir,Severe chest pain with sweating,1
+Dilara Yilmaz,Back injury,3
+Serkan Erdogan,Back injury,3
+Arda Demir,Sore throat,4
+Ece Kurt,Allergic reaction,3
+Nur Kara,Mild fever,4
+Elif Ozturk,Persistent vomiting,3
+Pinar Yilmaz,Persistent vomiting,3
+Merve Aslan,Mild fever,4
+Emine Kaya,Abdominal pain,3
+Efe Aslan,Dehydration,3
+Hasan Ozkan,High fever,3
+Ozlem Korkmaz,Kidney stone pain,3
+Omer Simsek,Eye irritation,4
+Sevgi Gunes,Minor cut,4
+Pinar Cakir,Skin rash,4
+Melike Celik,Twisted wrist,4
+Hasan Simsek,Dehydration,3
+Yusuf Dogan,Back injury,3
+Efe Erdogan,Ear pain,4
+Emre Simsek,Minor cut,4
+Esra Aydin,Abdominal pain,3
+Fatma Cetin,Seizure,2
+Dilara Acar,Dehydration,3
+Elif Erdogan,Deep cut,3
+Omer Arslan,Cold symptoms,5
+Omer Ozturk,Sore throat,4
+Yasemin Sahin,Drug overdose,2
+Nur Sahin,Deep cut,3
+Busra Cakir,Ear pain,4
+Mustafa Acar,Asthma attack,2
+Mehmet Koc,Abdominal pain,3
+Murat Erdogan,High fever,3
+Onur Ozturk,Broken leg,3
+Murat Sahin,Broken leg,3
+Dilara Aydin,Kidney stone pain,3
+Yasemin Kara,Persistent vomiting,3
+Busra Gunes,Abdominal pain,3
+Fatma Erdogan,High fever,3
+Yasemin Ozdemir,Abdominal pain,3
+Nur Ozdemir,Eye irritation,4
+Yusuf Koc,Kidney stone pain,3
+Asli Kara,Back injury,3
+Ece Kurt,Asthma attack,2
+Mert Ozturk,Minor cut,4
+Arda Unal,Broken leg,3
+Derya Yildirim,Persistent vomiting,3
+Burak Unal,Ear pain,4
+Tolga Cakir,Dehydration,3
+Melike Erdogan,Allergic reaction,3
+Zeynep Bulut,Drug overdose,2
+Can Simsek,Cold symptoms,5
+Deniz Acar,Abdominal pain,3
+Nur Kurt,Skin rash,4
+Derya Korkmaz,Mild headache,5
+Selin Dogan,Prescription refill,5
+Gizem Ozdemir,Drug overdose,2
+Derya Erdogan,Persistent vomiting,3
+Arda Simsek,Minor cut,4
+Yusuf Korkmaz,High fever,3
+Selin Koc,Urinary pain,4
+Ayse Kilic,Sprained ankle,4
+Esra Korkmaz,Mild fever,4
+Gizem Kurt,High fever,3
+Fatma Koc,Mild fever,4
+Fatma Simsek,Eye irritation,4
+Nur Ozturk,Dehydration,3
+Ismail Sahin,Minor cut,4
+Irem Korkmaz,Severe abdominal pain,2
+Nur Yilmaz,Minor cut,4
+Can Erdogan,Suspected heart attack,2
+Cansu Simsek,Ear pain,4
+Dilara Erdogan,Chest pain,2
+Sevgi Gunes,Sore throat,4
+Efe Yildiz,Deep cut,3
+Hatice Erdogan,Back injury,3
+Sevgi Gunes,Twisted wrist,4
+Mehmet Arslan,Kidney stone pain,3
+Deniz Sahin,Cough,5
+Irem Kara,Small splinter,5
+Burak Cakir,Dehydration,3
+Dilara Ozturk,Head injury,2
+Kaan Simsek,Back injury,3
+Cansu Arslan,Sore throat,4
+Serkan Tekin,Severe burn,2
+Melike Aksoy,Twisted wrist,4
+Gizem Ozturk,Kidney stone pain,3
+Huseyin Yildirim,High fever,3
+Burak Cetin,Prescription refill,5
+Cansu Kurt,Broken arm,3

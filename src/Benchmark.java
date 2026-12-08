@@ -5,9 +5,13 @@ public class Benchmark {
     public static void runBenchmark() {
         int[] testSizes = {1000, 10000, 50000};
         Random rand = new Random(42);
+        PatientDataset dataset = PatientDataset.load();
 
         System.out.println("\n=========================================================================================");
         System.out.println("                      PERFORMANCE BENCHMARK COMPARISON (ms)");
+        System.out.println(dataset != null
+                ? "Test data: " + dataset.size() + " realistic patients from data/patients.csv"
+                : "Test data: random patients (data/patients.csv not found)");
         System.out.println("=========================================================================================");
         System.out.printf("%-10s | %-12s | %-12s | %-12s | %-12s | %-12s | %-12s%n",
                 "Size (N)", "Heap Add", "List Add", "Heap Poll", "List Poll", "Heap Upd", "List Upd");
@@ -20,9 +24,15 @@ public class Benchmark {
             int[] updateUrgencies = new int[n / 5];
 
             for (int i = 0; i < n; i++) {
-                int urgency = rand.nextInt(5) + 1;
-                patientsForHeap[i] = new Patient(i + 1, "Patient-" + (i + 1), "Symptom", urgency, i + 1);
-                patientsForList[i] = new Patient(i + 1, "Patient-" + (i + 1), "Symptom", urgency, i + 1);
+                if (dataset != null) {
+                    int row = rand.nextInt(dataset.size());
+                    patientsForHeap[i] = dataset.createPatient(row, i + 1, i + 1);
+                    patientsForList[i] = dataset.createPatient(row, i + 1, i + 1);
+                } else {
+                    int urgency = rand.nextInt(5) + 1;
+                    patientsForHeap[i] = new Patient(i + 1, "Patient-" + (i + 1), "Symptom", urgency, i + 1);
+                    patientsForList[i] = new Patient(i + 1, "Patient-" + (i + 1), "Symptom", urgency, i + 1);
+                }
             }
 
             for (int i = 0; i < n / 5; i++) {
@@ -71,6 +81,41 @@ public class Benchmark {
             System.out.printf("%-10d | %-12.3f | %-12.3f | %-12.3f | %-12.3f | %-12.3f | %-12.3f%n",
                     n, heapAddMs, listAddMs, heapPollMs, listPollMs, heapUpdMs, listUpdMs);
         }
-        System.out.println("=========================================================================================\n");
+        System.out.println("=========================================================================================");
+        System.out.println("Correctness check (both structures return the same order): "
+                + (sameOrderCheck(2000) ? "PASSED" : "FAILED") + "\n");
+    }
+
+    private static boolean sameOrderCheck(int n) {
+        Random rand = new Random(7);
+        EmergencyQueue heapQueue = new HeapEmergencyQueue(n);
+        EmergencyQueue listQueue = new SortedListEmergencyQueue();
+
+        for (int i = 1; i <= n; i++) {
+            int urgency = rand.nextInt(5) + 1;
+            heapQueue.add(new Patient(i, "Patient-" + i, "Symptom", urgency, i));
+            listQueue.add(new Patient(i, "Patient-" + i, "Symptom", urgency, i));
+        }
+        for (int i = 0; i < n / 5; i++) {
+            int id = rand.nextInt(n) + 1;
+            int urgency = rand.nextInt(5) + 1;
+            heapQueue.updateUrgency(id, urgency);
+            listQueue.updateUrgency(id, urgency);
+        }
+        for (int i = 0; i < n / 10; i++) {
+            int id = rand.nextInt(n) + 1;
+            heapQueue.remove(id);
+            listQueue.remove(id);
+        }
+
+        if (heapQueue.size() != listQueue.size()) {
+            return false;
+        }
+        while (!heapQueue.isEmpty()) {
+            if (heapQueue.poll().getId() != listQueue.poll().getId()) {
+                return false;
+            }
+        }
+        return true;
     }
 }
