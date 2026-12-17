@@ -2,10 +2,12 @@
 
 **Data Structures course project**
 
-| Group member |
-| --- |
-| Melike Çelen |
-| Ahmet Alperen Doğan |
+## Group Members
+
+| Name | Student ID | Department |
+| --- | --- | --- |
+| Melike Çelen | 240504018 | Software Engineering |
+| Ahmet Alperen Doğan | 240504009 | Software Engineering |
 
 A Java application that manages an emergency room waiting list. Patients are treated by **urgency** (1 = critical, 5 = non-urgent); patients with the same urgency are treated in **arrival order**.
 
