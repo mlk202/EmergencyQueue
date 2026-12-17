@@ -1,5 +1,12 @@
 # Emergency Room Patient Queue
 
+**Data Structures course project**
+
+| Group member |
+| --- |
+| Melike Çelen |
+| Ahmet Alperen Doğan |
+
 A Java application that manages an emergency room waiting list. Patients are treated by **urgency** (1 = critical, 5 = non-urgent); patients with the same urgency are treated in **arrival order**.
 
 The same problem is solved with two data structures, which are then compared:
